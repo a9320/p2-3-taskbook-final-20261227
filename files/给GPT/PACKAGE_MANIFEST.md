@@ -6,6 +6,6 @@
 
 | 文件 | SHA-256 | 字节数 |
 |---|---|---|
-| `00-说明与提问.md` | `207913c4c84da15f1212b9b129f0e2a8272a76bd01dd2d2fedff2cc97b89f454` | 2198 |
-| `01-P2-3任务书定稿候选v3-阿里云Agent攻防-P2-3-引擎与四Agent实施-给WorkBuddy-20261227.md` | `c08e4b862a5d2babef485a85a6f435c1af6df8c73dd4207be3fc4ba57b78c6ba` | 21729 |
-| `02-GPT建议33-回执-任务书定稿修正与Docker第1步三条件-20261227.md` | `a823eab4de65e5e1bf14afaf6d67ad339ba61f5db5b1e45c18433ef563e3f45b` | 5778 |
+| `00-说明与提问.md` | `bcee9ffea1cf61ef2e7c78434935a5a541676fcc6448eb37c37bc21566baedab` | 1483 |
+| `01-P2-3任务书定稿候选v3-阿里云Agent攻防-P2-3-引擎与四Agent实施-给WorkBuddy-20261227.md` | `aaf9b2c01a2b924abec94f4839a9b6744eff924f8d939772f285507d26ab3f98` | 23173 |
+| `02-GPT建议34-回执-正文未读受限审查与A-H10-B-D1D6增补-20261227.md` | `6e8f32a1459621c99550da7978b812372a269cc4ab3004356b5ae3c115b068ab` | 7982 |
